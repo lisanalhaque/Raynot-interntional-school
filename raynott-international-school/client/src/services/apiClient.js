@@ -1,4 +1,8 @@
-const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '').trim().replace(/\/$/, '');
+const configuredApiUrl = (import.meta.env.VITE_API_BASE_URL || '').trim();
+const productionApiUrl = 'https://raynot-interntional-school.onrender.com/api/v1';
+const API_BASE_URL = (configuredApiUrl || (
+  import.meta.env.PROD ? productionApiUrl : 'http://localhost:5000/api/v1'
+)).replace(/\/$/, '');
 
 export const isLiveApiConfigured = () => Boolean(API_BASE_URL);
 

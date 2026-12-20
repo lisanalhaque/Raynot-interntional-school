@@ -2,11 +2,15 @@ import dotenv from 'dotenv';
 
 dotenv.config();
 
-const parseOrigins = (value) =>
-  (value || 'http://localhost:5173,https://raynot-interntional-school.vercel.app')
+const parseOrigins = (value) => {
+  const defaults = ['http://localhost:5173', 'https://raynot-interntional-school.vercel.app'];
+  const configured = (value || '')
     .split(',')
     .map((origin) => origin.trim())
     .filter(Boolean);
+
+  return [...new Set([...defaults, ...configured])];
+};
 
 export const env = {
   port: Number(process.env.PORT) || 5000,
