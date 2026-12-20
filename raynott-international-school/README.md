@@ -183,8 +183,8 @@ Accepts `multipart/form-data` with `fullName`, `email`, `phone`, `position`, `qu
 ## Deployment
 
 - **Database**: Provision a cluster in MongoDB Atlas, create a least-privilege database user, configure network IP rules, and copy the SRV connection string to `MONGODB_URI`.
-- **Server (Render / Railway)**: Deploy `server/` as a Node web service, set `NODE_ENV=production`, `MONGODB_URI`, and `CLIENT_ORIGIN` to the deployed frontend URL, then run `npm run seed`.
-- **Client (Netlify / Vercel)**: Set root directory to `client/`, build command `npm run build`, output directory `dist`, configure `VITE_API_BASE_URL`, `VITE_WHATSAPP_NUMBER`, and `VITE_MAP_EMBED_URL`. Both `client/public/_headers` (Netlify) and `client/vercel.json` (Vercel) include SPA routing and security headers.
+- **Server (Render)**: Backend service: `https://raynot-interntional-school.onrender.com`. Deploy `server/`, set `NODE_ENV=production`, `MONGODB_URI`, and `CLIENT_ORIGIN=https://raynot-interntional-school.vercel.app`, then run `npm run seed`.
+- **Client (Vercel)**: Frontend: `https://raynot-interntional-school.vercel.app`. Set root directory to `client/`, build command `npm run build`, output directory `dist`, and configure `VITE_API_BASE_URL=https://raynot-interntional-school.onrender.com/api/v1`. `client/vercel.json` includes SPA routing and security headers.
 
 ## Security
 

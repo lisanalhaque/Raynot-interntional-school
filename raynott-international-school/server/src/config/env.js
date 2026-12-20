@@ -3,7 +3,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 const parseOrigins = (value) =>
-  (value || 'http://localhost:5173')
+  (value || 'http://localhost:5173,https://raynot-interntional-school.vercel.app')
     .split(',')
     .map((origin) => origin.trim())
     .filter(Boolean);
