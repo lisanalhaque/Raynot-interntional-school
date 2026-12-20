@@ -1,0 +1,25 @@
+.enquiry-form {
+  display: grid;
+  gap: var(--space-4);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-md);
+}
+
+.enquiry-form__grid {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.enquiry-form__actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+@media (min-width: 640px) {
+  .enquiry-form__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

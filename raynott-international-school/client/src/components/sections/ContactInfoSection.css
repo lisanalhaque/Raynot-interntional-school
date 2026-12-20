@@ -1,0 +1,43 @@
+.contact-info {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.contact-info__list {
+  font-style: normal;
+  display: grid;
+  gap: var(--space-3);
+  color: var(--color-text-muted);
+}
+
+.contact-info__list p {
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.contact-info__list svg {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  color: var(--color-accent);
+}
+
+.contact-info__list a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.contact-info__map-wrap {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-info__map {
+  width: 100%;
+  height: 360px;
+  border: 0;
+  display: block;
+}

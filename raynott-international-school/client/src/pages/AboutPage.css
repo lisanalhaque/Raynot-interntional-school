@@ -1,0 +1,11 @@
+.about-block {
+  margin-bottom: var(--space-12);
+}
+
+.about-block:last-child {
+  margin-bottom: 0;
+}
+
+.about-member-name {
+  margin-top: var(--space-3);
+}

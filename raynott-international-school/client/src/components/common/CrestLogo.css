@@ -1,0 +1,18 @@
+.crest-logo {
+  flex-shrink: 0;
+}
+
+.crest-logo--sm {
+  width: 36px;
+  height: 36px;
+}
+
+.crest-logo--md {
+  width: 48px;
+  height: 48px;
+}
+
+.crest-logo--lg {
+  width: 60px;
+  height: 60px;
+}

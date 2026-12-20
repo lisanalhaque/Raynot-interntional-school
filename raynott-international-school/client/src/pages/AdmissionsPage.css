@@ -1,0 +1,27 @@
+.admissions-block {
+  margin-bottom: var(--space-12);
+}
+
+.admissions-block:last-child {
+  margin-bottom: 0;
+}
+
+.admissions-helpdesk__row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.admissions-helpdesk__row svg {
+  flex-shrink: 0;
+  color: var(--color-accent-bright);
+}
+
+.admissions-helpdesk__row p {
+  margin: 0;
+}
+
+.admissions-helpdesk__row a {
+  color: #ffd7b5;
+  text-decoration: underline;
+}

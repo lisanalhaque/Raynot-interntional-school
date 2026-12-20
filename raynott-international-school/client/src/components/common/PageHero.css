@@ -1,0 +1,35 @@
+.page-hero {
+  background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 70%);
+  color: var(--color-text-inverse);
+  padding-block: var(--space-12);
+  border-bottom: 4px solid var(--color-accent-bright);
+}
+
+.page-hero__eyebrow {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent-bright);
+}
+
+.page-hero__title {
+  color: var(--color-text-inverse);
+  font-size: var(--text-4xl);
+  margin-bottom: var(--space-3);
+}
+
+.page-hero__subtitle {
+  max-width: 720px;
+  margin-bottom: 0;
+  font-size: var(--text-lg);
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.page-hero__actions {
+  margin-top: var(--space-6);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}

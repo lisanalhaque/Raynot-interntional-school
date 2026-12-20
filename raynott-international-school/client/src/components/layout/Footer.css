@@ -1,0 +1,113 @@
+.site-footer {
+  background-color: var(--color-primary-dark);
+  color: rgba(255, 255, 255, 0.88);
+  padding-top: var(--space-12);
+  border-top: 4px solid var(--color-accent-bright);
+}
+
+.site-footer__grid {
+  display: grid;
+  gap: var(--space-8);
+  padding-bottom: var(--space-10);
+}
+
+.site-footer__logo-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.site-footer__name {
+  margin: 0;
+  font-size: var(--text-base);
+  color: var(--color-text-inverse);
+}
+
+.site-footer__tagline {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: #ffd7b5;
+}
+
+.site-footer__summary {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.site-footer__heading {
+  font-size: var(--text-base);
+  color: var(--color-accent-bright);
+  margin-bottom: var(--space-3);
+}
+
+.site-footer__links {
+  display: grid;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.site-footer__links a:hover {
+  color: var(--color-text-inverse);
+  text-decoration: underline;
+}
+
+.site-footer__address {
+  font-style: normal;
+  display: grid;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.site-footer__address p {
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.site-footer__address svg {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  color: var(--color-accent-bright);
+}
+
+.site-footer__bottom {
+  background-color: #061329;
+  padding-block: var(--space-4);
+  font-size: var(--text-xs);
+}
+
+.site-footer__bottom-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.site-footer__bottom-inner p {
+  margin: 0;
+}
+
+.site-footer__portals {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.site-footer__portals a:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 640px) {
+  .site-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-footer__grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  }
+}

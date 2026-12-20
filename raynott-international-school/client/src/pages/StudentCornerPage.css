@@ -1,0 +1,29 @@
+.student-task__title {
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-1);
+  font-size: var(--text-base);
+}
+
+.student-task__due {
+  margin: 0;
+  font-size: var(--text-sm);
+}
+
+.student-elearning-list {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.student-elearning-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.student-elearning-list a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}

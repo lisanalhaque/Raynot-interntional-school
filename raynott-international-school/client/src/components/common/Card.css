@@ -1,0 +1,28 @@
+.card {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.card--interactive:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.card--accent {
+  border-top: 4px solid var(--color-accent-bright);
+}
+
+.card--navy {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary-light);
+  color: var(--color-text-inverse);
+}
+
+.card--navy h3,
+.card--navy h4 {
+  color: var(--color-text-inverse);
+}

@@ -1,0 +1,9 @@
+.facility-card {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+}
+
+.facility-card__icon {
+  color: var(--color-accent);
+}

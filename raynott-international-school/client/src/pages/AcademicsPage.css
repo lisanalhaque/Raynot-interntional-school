@@ -1,0 +1,17 @@
+.academics-block {
+  margin-bottom: var(--space-12);
+}
+
+.academics-block:last-child {
+  margin-bottom: 0;
+}
+
+.academics-tab-panel {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+}
+
+.academics-tab-panel__title {
+  margin-bottom: 0;
+}

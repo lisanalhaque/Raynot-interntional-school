@@ -1,0 +1,9 @@
+.career-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.career-card__title {
+  margin-top: var(--space-3);
+}

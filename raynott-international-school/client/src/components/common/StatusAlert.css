@@ -1,0 +1,37 @@
+.status-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  font-size: var(--text-sm);
+}
+
+.status-alert--success {
+  background-color: var(--color-success-bg);
+  border-color: #bbf7d0;
+  color: var(--color-success);
+}
+
+.status-alert--error {
+  background-color: var(--color-error-bg);
+  border-color: #fecaca;
+  color: var(--color-error);
+}
+
+.status-alert--info {
+  background-color: var(--color-primary-tint);
+  border-color: #cbdcf5;
+  color: var(--color-primary);
+}
+
+.status-alert__icon {
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.status-alert__message {
+  margin: 0;
+  font-weight: 500;
+}
